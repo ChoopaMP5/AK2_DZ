@@ -1,5 +1,14 @@
 #include "calculator.h"
 
+double Calculator::Div (double a, double b)
+{
+	if (b==0)
+	{
+		print("Error caused by division by zero")
+		return 0;
+	}
+	return a/b;
+}
 int Calculator::Add (double a, double b)
 {
 
